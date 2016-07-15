@@ -16,14 +16,14 @@ In this case we choose to evaluate the particle covariance metrix using scikit-l
 This method minimizes the mean squared srror between the estimated and the real covariance matrix by finding the optimal shrinkage coefficient.[http://scikit-learn.org/stable/modules/covariance.html](http://scikit-learn.org/stable/modules/covariance.html)
 
 
--A module for specifying particle covariance using method proposed by Turner & Van Zandt (2012), optimal covariance matrix for a multivariate normal perturbation kernel (Filippi et al 2012) and a weighted covariance metric (Beaumont et al 2009)
+- A module for specifying particle covariance using method proposed by Turner & Van Zandt (2012), optimal covariance matrix for a multivariate normal perturbation kernel (Filippi et al 2012) and a weighted covariance metric (Beaumont et al 2009)
 
--Restart files output frequently so an interrupted sampling run can be resumed at any iteration
+- Restart files output frequently so an interrupted sampling run can be resumed at any iteration
 
--Output and restart files are backed up every iteration before new output is written
+- Output and restart files are backed up every iteration before new output is written
 
--User defined distance metric and simulation methods
+- User defined distance metric and simulation methods
 
--A module for specifying heterogeneous parameter priors
+- A module for specifying heterogeneous parameter priors
 
--A module for specifying a constant, linear, log or exponential tolerance level 
+- A module for specifying a constant, linear, log or exponential tolerance level 
