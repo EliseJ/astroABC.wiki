@@ -1,1 +1,1 @@
-[[https://github.com/EliseJ/astroABC/blob/master/abc_logo.pdf|alt=abc_logo]]]
+![https://github.com/EliseJ/astroABC/blob/master/abc_logo.jpg]
