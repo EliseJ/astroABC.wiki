@@ -1,1 +1,2 @@
-![https://github.com/EliseJ/astroABC/blob/master/abc_logo.jpg]
+![](https://github.com/EliseJ/astroABC/blob/master/abc_logo.jpg)
+
