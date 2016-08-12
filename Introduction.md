@@ -1,4 +1,4 @@
-## Introduction ##
+
 
 Approximate Bayesian computation
 (ABC) and so called "likelihood free" Markov chain Monte Carlo techniques are popular methods
