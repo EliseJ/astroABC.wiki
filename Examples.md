@@ -1,4 +1,8 @@
-To use the astroABC sampler you need to provide some data, a way of creating mock data given input parameters from the sampler (a simulation model) and a distance metric method.
+To use the astroABC sampler you need to provide:
+
+- a data set 
+- a way of creating a mock data set given input parameters from the sampler (a simulation model) 
+- a distance metric method.
 
 The following are some simple examples. Firstly the Gaussian and asymmetric Gaussian examples both demonstrate how to use astroABC and the code to run these can be found in the [examples] directory.
 
