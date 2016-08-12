@@ -1,1 +1,0 @@
-In this example we generate some data from an asymmetric Gaussian distibution and fit for the parameters of the distribution using astroABC.
