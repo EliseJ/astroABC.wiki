@@ -1,0 +1,1 @@
+As an introductory example we can use **astroABC** to find the posterior distribution for some Gaussian distributed data. Although in this case we already know the likelihood this example is to illustrate how to call astroABC and provide user-defined metrics.
