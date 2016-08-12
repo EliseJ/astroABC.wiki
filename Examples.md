@@ -11,7 +11,7 @@ The following are some simple examples. Firstly the Gaussian and asymmetric Gaus
 The pendulum and supernovae examples are two toy physical examples which compare standard MCMC and ABC approach and are meant as a teaching resource.
 
 
-* [Multi-Gaussian](https://github.com/EliseJ/astroABC/wiki/Simple-Gaussian)
-* [Asymmetric-Gaussian](https://github.com/EliseJ/astroABC/wiki/Asymmetric-Gaussian)
-* [Pendulum](https://github.com/EliseJ/astroABC/wiki/Pendulum)
-* [Supernovae](https://github.com/EliseJ/astroABC/wiki/Supernovae)
+* [Multi-Gaussian](https://github.com/EliseJ/astroABC/blob/master/examples/multi-gaussian%20example.ipynb)
+* [Asymmetric-Gaussian](https://github.com/EliseJ/astroABC/blob/master/examples/asymmetric-gaussian.ipynb)
+* [Pendulum](https://github.com/EliseJ/astroABC/blob/master/examples/pendulum.ipynb)
+* [Supernovae](https://github.com/EliseJ/astroABC/blob/master/examples/supernovae.ipynb)
