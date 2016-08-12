@@ -1,1 +1,0 @@
-Supernove example
