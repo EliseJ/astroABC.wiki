@@ -23,7 +23,7 @@
 Install astroABC using pip
 
 ```
-$pip install astroabc
+$ pip install astroabc
 ```
 
 or git clone the repository using the url above. 
