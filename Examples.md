@@ -4,7 +4,7 @@ To use the astroABC sampler you need to provide:
 - a way of creating a mock data set given input parameters from the sampler (a simulation model) 
 - a distance metric method.
 
-The following are some simple examples. Firstly the Gaussian and asymmetric Gaussian examples both demonstrate how to use astroABC and the code to run these can be found in the [examples] directory.
+The following are some simple examples. The Gaussian example demonstrates how to use astroABC in serial or in parallel and the code to run this can be found in the [examples] directory.
 
 [examples]:https://github.com/EliseJ/astroABC/tree/master/examples
 
