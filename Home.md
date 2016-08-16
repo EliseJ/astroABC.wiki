@@ -13,8 +13,8 @@
 <br>
 <br>
 <br>
-* [Introduction](https://github.com/EliseJ/astroABC/wiki/Introduction)
-* [Examples](https://github.com/EliseJ/astroABC/wiki/Introduction)
+* [Introduction](https://github.com/EliseJ/astroABC/blob/master/examples/Introduction.ipynb)
+* [Examples](https://github.com/EliseJ/astroABC/wiki/Examples)
 
 <br>
 
