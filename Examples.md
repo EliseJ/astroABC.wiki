@@ -12,6 +12,5 @@ The pendulum and supernovae examples are two toy physical examples which compare
 
 
 * [Multi-Gaussian](https://github.com/EliseJ/astroABC/blob/master/examples/multi-gaussian%20example.ipynb)
-* [Asymmetric-Gaussian](https://github.com/EliseJ/astroABC/blob/master/examples/asymmetric-gaussian.ipynb)
-* [Pendulum](https://github.com/EliseJ/astroABC/blob/master/examples/pendulum.ipynb)
 * [Supernovae](https://github.com/EliseJ/astroABC/blob/master/examples/supernovae.ipynb)
+* [Pendulum](https://github.com/EliseJ/astroABC/blob/master/examples/pendulum.ipynb)
