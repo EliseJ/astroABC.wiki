@@ -1,6 +1,12 @@
 
 The following are some simple examples. The Gaussian example demonstrates how to use astroABC in serial or in parallel and the code to run this can be found in the [examples] directory.
 
+If you have downloaded the repo you can run the multiGaussian example using
+
+```
+$> python gaussian.py gaussian_params.ini 
+```
+
 [examples]:https://github.com/EliseJ/astroABC/tree/master/examples
 
 The pendulum and supernovae examples are two toy physical examples which compare standard MCMC and ABC approach and are meant as a teaching resource.
