@@ -1,6 +1,5 @@
 
-The following are some simple examples. 
-The ipython notebooks and all the code needed are provided in the [examples] directory. 
+Ipython notebooks and all the code needed to run the following examples are provided in the [examples] directory. 
 The Gaussian example demonstrates how to use astroABC in serial or in parallel and the code to run this can be found in the [examples] directory.
 
 If you have downloaded the repo you can run the multiGaussian example using
