@@ -15,6 +15,7 @@
 <br>
 * [Introduction](https://github.com/EliseJ/astroABC/wiki/Introduction)
 * [Examples](https://github.com/EliseJ/astroABC/wiki/Examples)
+*[Running astroABC in parallel](https://github.com/EliseJ/astroABC/blob/master/examples/parallel_astroabc.ipynb)
 
 <br>
 
